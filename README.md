@@ -1,6 +1,8 @@
-# SriLav-Technologies-Employee-Handbook-RAG-Chatbot
-An AI-powered Employee Handbook chatbot built using n8n, Google Drive, Pinecone, and Google Gemini. It helps employees find information from company handbook documents through a conversational chat interface. Developed as a hands-on learning project in AI agents, RAG, and workflow automation.
 # SriLav Technologies – Employee Handbook RAG Chatbot
+
+An AI-powered Employee Handbook chatbot built using n8n, Google Drive, Pinecone, and Google Gemini. It helps employees find information from company handbook documents through a conversational chat interface.
+
+Developed as a hands-on learning project in AI agents, RAG, and workflow automation.
 
 ## Project Overview
 
@@ -71,15 +73,15 @@ This workflow allows users to interact with the Employee Handbook through a chat
 
 ### 1. n8n Workflow Architecture
 
-![n8n Workflow](screenshots/n8n-workflow.png)
+![n8n Workflow](./screenshots/n8n-workflow.png)
 
 ### 2. Chatbot Output
 
-![Chatbot Output](screenshots/chatbot-output.png)
+![Chatbot Output](./screenshots/chatbot-output.png)
 
 ### 3. Employee Handbook Response
 
-![Handbook Response](screenshots/handbook-response.png)
+![Handbook Response](./screenshots/handbook-response.png)
 
 ## Example Questions
 
@@ -95,7 +97,7 @@ The chatbot retrieves relevant information from the Employee Handbook to generat
 ## Project Structure
 
 ```text
-SriLav-Technologies-RAG-Chatbot/
+SriLav-Technologies-Employee-Handbook-RAG-Chatbot/
 │
 ├── README.md
 │
