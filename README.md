@@ -72,15 +72,12 @@ This workflow allows users to interact with the Employee Handbook through a chat
 ## Screenshots
 
 ### 1. n8n Workflow Architecture
-
 ![n8n Workflow](./screenshots/n8n-workflow.png)
 
 ### 2. Chatbot Output
-
 ![Chatbot Output](./screenshots/chatbot-output.png)
 
 ### 3. Employee Handbook Response
-
 ![Handbook Response](./screenshots/handbook-response.png)
 ## Example Questions
 
