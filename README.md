@@ -82,7 +82,6 @@ This workflow allows users to interact with the Employee Handbook through a chat
 ### 3. Employee Handbook Response
 
 ![Handbook Response](./screenshots/handbook-response.png)
-
 ## Example Questions
 
 Users can ask questions such as:
