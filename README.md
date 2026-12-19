@@ -33,31 +33,23 @@ The project automates document processing, embedding generation, vector storage,
 
 ## Workflow Architecture
 
-The project consists of two main workflows.
+The project uses n8n workflows for document processing and chatbot interaction.
 
-### 1. Document Processing Workflow
+### 1. Document Processing
 
-This workflow processes the Employee Handbook PDF and stores its information in the Pinecone vector database.
-
-**Steps:**
-
-1. **Google Drive Trigger** – Detects the uploaded Employee Handbook PDF.
-2. **Download File** – Downloads the PDF from Google Drive.
-3. **Default Data Loader** – Loads and extracts document content.
-4. **Google Gemini Embeddings** – Converts document text into vector embeddings.
-5. **Pinecone Vector Store** – Stores the generated embeddings for retrieval.
+- Google Drive Trigger – Detects the uploaded Employee Handbook PDF.
+- Download File – Downloads the PDF from Google Drive.
+- Default Data Loader – Loads and extracts document content.
+- Google Gemini Embeddings – Converts document text into vector embeddings.
+- Pinecone Vector Store – Stores embeddings for retrieval.
 
 ### 2. Chatbot Workflow
 
-This workflow allows users to interact with the Employee Handbook through a chat interface.
-
-**Steps:**
-
-1. **Chat Trigger** – Receives user messages.
-2. **AI Agent** – Processes the user's question.
-3. **Pinecone Vector Store** – Retrieves relevant information from the Employee Handbook.
-4. **Google Gemini Chat Model** – Generates an answer using the retrieved context.
-5. **Chat Response** – Returns the generated answer to the user.
+- Chat Trigger – Receives user messages.
+- AI Agent – Processes the user's question.
+- Pinecone Vector Store – Retrieves relevant information.
+- Google Gemini Chat Model – Generates an answer using retrieved context.
+- Chat Response – Returns the answer to the user.
 
 ## Key Features
 
@@ -65,23 +57,25 @@ This workflow allows users to interact with the Employee Handbook through a chat
 - AI-powered question answering.
 - Semantic search using vector embeddings.
 - Context-based information retrieval.
-- Integration with Google Drive.
+- Google Drive integration.
 - Pinecone vector database integration.
 - Interactive chatbot interface.
 
 ## Screenshots
 
 ### 1. n8n Workflow Architecture
-![n8n Workflow](./screenshots/n8n-workflow.png)
+
+![n8n Workflow](./n8n-workflow.png)
 
 ### 2. Chatbot Output
-![Chatbot Output](./screenshots/chatbot-output.png)
+
+![Chatbot Output](./chatbot-output.png)
 
 ### 3. Employee Handbook Response
-![Handbook Response](./screenshots/handbook-response.png)
-## Example Questions
 
-Users can ask questions such as:
+![Handbook Response](./handbook-response.png)
+
+## Example Questions
 
 - What is the company's work-from-home policy?
 - What is the leave policy?
@@ -96,21 +90,16 @@ The chatbot retrieves relevant information from the Employee Handbook to generat
 SriLav-Technologies-Employee-Handbook-RAG-Chatbot/
 │
 ├── README.md
-│
-├── workflow/
-│   ├── document-processing-workflow.json
-│   └── chatbot-workflow.json
-│
-└── screenshots/
-    ├── n8n-workflow.png
-    ├── chatbot-output.png
-    └── handbook-response.png
+├── SriLav Technologies Employee Handbook chatbot.json
+├── n8n-workflow.png
+├── chatbot-output.png
+└── handbook-response.png
 ```
 
 ## Setup and Usage
 
 1. Install or run n8n.
-2. Import the workflow JSON files into n8n.
+2. Import the exported n8n workflow JSON file.
 3. Configure Google Drive credentials.
 4. Configure Google Gemini credentials.
 5. Configure Pinecone credentials and vector store settings.
@@ -136,7 +125,7 @@ Through this project, I gained practical experience in:
 - Support multiple employee documents.
 - Improve document retrieval accuracy.
 - Add multilingual chatbot support.
-- Implement more advanced document filtering.
+- Implement advanced document filtering.
 - Improve error handling and response validation.
 
 ## Project Status
